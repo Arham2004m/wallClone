@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --font-figtree: "Figtree";
+  --blue-600: #0053e2;
+  --blue-500: #0071dc;
+  --blue-login: #007cc8;
+  --blue-50: #e9f1fd;
+  --navy-900: #041e42;
+  --yellow-400: #ffc220;
+  --yellow-50: #fff5d9;
+  --yellow-700: #995213;
+  --text-900: #2e2f32;
+  --text-700: #46474a;
+  --text-500: #74767c;
+  --text-400: #909196;
+  --border-200: #e3e4e5;
+  --border-300: #babbbe;
+  --bg-page: #f8f8f8;
+  --bg-card: #ffffff;
+  --bg-hover: #f2f2f2;
+  --green-600: #2a8703;
+  --green-50: #eaf3e6;
+  --red-600: #de1c24;
+  --red-50: #fce8e8;
+  --grey-chip: #6d6e71;
+  --toast: #74767c;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-dropdown: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+@theme inline {
+  --color-blue-600: var(--blue-600);
+  --color-blue-500: var(--blue-500);
+  --color-blue-login: var(--blue-login);
+  --color-blue-50: var(--blue-50);
+  --color-navy-900: var(--navy-900);
+  --color-yellow-400: var(--yellow-400);
+  --color-yellow-50: var(--yellow-50);
+  --color-yellow-700: var(--yellow-700);
+  --color-text-900: var(--text-900);
+  --color-text-700: var(--text-700);
+  --color-text-500: var(--text-500);
+  --color-text-400: var(--text-400);
+  --color-border-200: var(--border-200);
+  --color-border-300: var(--border-300);
+  --color-bg-page: var(--bg-page);
+  --color-bg-card: var(--bg-card);
+  --color-bg-hover: var(--bg-hover);
+  --color-green-600: var(--green-600);
+  --color-green-50: var(--green-50);
+  --color-red-600: var(--red-600);
+  --color-red-50: var(--red-50);
+  --color-grey-chip: var(--grey-chip);
+  --color-toast: var(--toast);
+
+  --font-sans: var(--font-figtree), system-ui, -apple-system, sans-serif;
+
+  --shadow-card: var(--shadow-card);
+  --shadow-dropdown: var(--shadow-dropdown);
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-900);
+  font-family: var(--font-figtree), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 1280px;
+}
+
+/* Focus visible outline */
+*:focus-visible {
+  outline: 2px solid var(--blue-600);
+  outline-offset: 2px;
+}
+
+/* Thin subtle scrollbars matching reference */
+.thin-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: #c8c9cc;
+  border-radius: 9999px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #909196;
+}

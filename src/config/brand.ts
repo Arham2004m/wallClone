@@ -1,0 +1,15 @@
+export const brand = {
+  marketplaceName: "Marketly",
+  productName: "Seller Center",
+  fulfillmentShort: "MFS",
+  fulfillmentLong: "Marketly Fulfillment Services",
+  adsBrand: "Marketly Connect",
+  assistantName: "Marty",
+  logo: "/brand/logo.svg",
+  sellerName: "Hamxa",
+  sellerHandle: "Hamxa E_Alpha",
+  sellerEmail: "seller@marketly-demo.com",
+  partnerId: "10002783523",
+  accountRating: 3.67,
+  currentBalance: 458.25,
+} as const;
